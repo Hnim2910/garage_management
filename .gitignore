@@ -1,0 +1,50 @@
+# Compiled files
+*.class
+target/
+temp_classes/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Build files
+build/
+dist/
+
+# Sensitive data
+*.env
+credentials.json
+
+# Node modules (if any)
+node_modules/
+
+# Scripts and local files (không push lên GitHub)
+*.bat
+*.sh
+*.md
+*.txt
+.claude/
+pom.xml
+tomcat-users-example.xml
+update_database.sql
